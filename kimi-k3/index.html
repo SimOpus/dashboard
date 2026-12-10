@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <link rel="preload" as="font" type="font/woff2" href="/dashboard/assets/dm-sans-latin-wght-italic-Cz4n9dED.woff2" crossorigin="anonymous">
+    <link rel="preload" as="font" type="font/woff2" href="/dashboard/assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2" crossorigin="anonymous">
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="SimOpus inference performance curves for Kimi-K3"
+    />
+    <link rel="icon" type="image/png" href="/dashboard/assets/simopus-icon-light-BwiMN-aJ.png" />
+    <title>Kimi-K3 · SimOpus inference performance</title>
+    <script>
+      (function () {
+        try {
+          var shared = localStorage.getItem("simopus-theme");
+          var docs = localStorage.getItem("isDarkMode");
+          var theme =
+            shared === "dark" || shared === "light"
+              ? shared
+              : docs === "true"
+                ? "dark"
+                : docs === "false"
+                  ? "light"
+                  : null;
+          if (!theme) {
+            document.documentElement.dataset.theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+            return;
+          }
+          document.documentElement.dataset.theme = theme;
+          localStorage.setItem("simopus-theme", theme);
+          localStorage.setItem("isDarkMode", theme === "dark" ? "true" : "false");
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="/dashboard/assets/index-C4s15HOA.js"></script>
+    <link rel="stylesheet" crossorigin href="/dashboard/assets/index-CTV9HG00.css">
+    <link rel="preload" as="fetch" crossorigin href="/dashboard/data/snapshots/snapshot-20261210t090526z/manifest.json">
+    <link rel="preload" as="fetch" crossorigin href="/dashboard/data/snapshots/snapshot-20261210t090526z/curve-study/deepseek-r1-mi355x-fp8-short.json">
+    <link rel="preload" as="fetch" crossorigin href="/dashboard/data/snapshots/snapshot-20261210t090526z/curve-study/deepseek-r1-mxfp4-mi355x-short.json">
+    <link rel="preload" as="fetch" crossorigin href="/dashboard/data/snapshots/snapshot-20261210t090526z/curve-study/deepseek-v41-flash-mi355x-20261111-curves.json">
+    <link rel="preload" as="fetch" crossorigin href="/dashboard/data/snapshots/snapshot-20261210t090526z/curve-study/deepseek-v41-flash-mi355x-curves.json">
+    <link rel="preload" as="fetch" crossorigin href="/dashboard/data/snapshots/snapshot-20261210t090526z/study/inferencex-deepseek-r1-mi355x-report.json">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

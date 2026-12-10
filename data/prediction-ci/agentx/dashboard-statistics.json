@@ -1,0 +1,549 @@
+{
+  "schema_version": 1,
+  "case_count": 9,
+  "clock": "simulator virtual time",
+  "simopus_commit": "61bc00593a85250bf565bc08d9528b24a4e3a882",
+  "normalized_definition": "1 / statistic(E2E seconds / actual output tokens) over eligible requests",
+  "cases": [
+    {
+      "case_id": "C01",
+      "measurement_type": "serving_simulation",
+      "config": {
+        "harness_config": "inputs/C01/workload.json"
+      },
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "revision": "5254448103b6254fc646dacbca1cbbf20e9216c1",
+      "gpu_count": 2,
+      "requests": 298,
+      "normalized_requests": 298,
+      "decode_requests": 297,
+      "source": "C01/result/profile_export.jsonl",
+      "stats": {
+        "ttft_s": {
+          "mean": 0.585916294295302,
+          "p50": 0.5684154775,
+          "p75": 0.7920307142499999,
+          "p90": 0.9219811962000001,
+          "p95": 1.0353320218999982,
+          "p99": 1.9813645616099955
+        },
+        "e2e_s": {
+          "mean": 5.141205410010067,
+          "p50": 2.5879260905,
+          "p75": 7.040590055999999,
+          "p90": 12.450701838900004,
+          "p95": 16.230757917249996,
+          "p99": 30.564327524509995
+        },
+        "full_response_itl_s": {
+          "mean": 0.0023516897472270737,
+          "p50": 0.0023212478507109004,
+          "p75": 0.002355275422939068,
+          "p90": 0.002454213327065527,
+          "p95": 0.0026146508521985978,
+          "p99": 0.0026916639873278236
+        },
+        "interactivity_tokens_per_second_per_user": {
+          "mean": 425.2261596918219,
+          "p50": 430.8027683014298,
+          "p75": 424.57879459045773,
+          "p90": 407.46254165105034,
+          "p95": 382.4602428883091,
+          "p99": 371.5173976796264
+        },
+        "e2e_normalized_tokens_per_second_per_user": {
+          "mean": 163.25256042109137,
+          "p50": 348.5439641217916,
+          "p75": 266.91941347061663,
+          "p90": 154.48279798006553,
+          "p95": 123.59551795112321,
+          "p99": 29.89299256333501
+        }
+      },
+      "requests_per_second": 0.08288419721465169,
+      "input_tokens_per_second_per_gpu": 12370.63011666952,
+      "output_tokens_per_second_per_gpu": 81.04864600821514,
+      "total_tokens_per_second_per_gpu": 12451.678762677735
+    },
+    {
+      "case_id": "C02",
+      "measurement_type": "serving_simulation",
+      "config": {
+        "harness_config": "inputs/C02/workload.json"
+      },
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "revision": "5254448103b6254fc646dacbca1cbbf20e9216c1",
+      "gpu_count": 2,
+      "requests": 672,
+      "normalized_requests": 672,
+      "decode_requests": 670,
+      "source": "C02/result/profile_export.jsonl",
+      "stats": {
+        "ttft_s": {
+          "mean": 0.543315601672619,
+          "p50": 0.35534569699999996,
+          "p75": 0.751613236,
+          "p90": 1.0579131265,
+          "p95": 1.651593411300001,
+          "p99": 2.3137306501999997
+        },
+        "e2e_s": {
+          "mean": 3.772242275559524,
+          "p50": 1.6411913475,
+          "p75": 4.43163120875,
+          "p90": 10.11016772409999,
+          "p95": 14.714081858700002,
+          "p99": 22.643724317419846
+        },
+        "full_response_itl_s": {
+          "mean": 0.0024837501243185948,
+          "p50": 0.0023550541043793854,
+          "p75": 0.002571676276447292,
+          "p90": 0.002768178035652912,
+          "p95": 0.002970003006221847,
+          "p99": 0.003220128812487023
+        },
+        "interactivity_tokens_per_second_per_user": {
+          "mean": 402.6169904165965,
+          "p50": 424.6186948063873,
+          "p75": 388.8514309357302,
+          "p90": 361.24844107584164,
+          "p95": 336.6999958939786,
+          "p99": 310.54658314356794
+        },
+        "e2e_normalized_tokens_per_second_per_user": {
+          "mean": 97.592524641895,
+          "p50": 308.8829174455413,
+          "p75": 239.63499443195457,
+          "p90": 127.52401388286043,
+          "p95": 79.44976022352257,
+          "p99": 15.72876398382209
+        }
+      },
+      "requests_per_second": 0.1865467930306529,
+      "input_tokens_per_second_per_gpu": 17658.508185506133,
+      "output_tokens_per_second_per_gpu": 121.76744755287831,
+      "total_tokens_per_second_per_gpu": 17780.27563305901
+    },
+    {
+      "case_id": "C03",
+      "measurement_type": "serving_simulation",
+      "config": {
+        "harness_config": "inputs/C03/workload.json"
+      },
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "revision": "5254448103b6254fc646dacbca1cbbf20e9216c1",
+      "gpu_count": 2,
+      "requests": 1383,
+      "normalized_requests": 1383,
+      "decode_requests": 1381,
+      "source": "C03/result/profile_export.jsonl",
+      "stats": {
+        "ttft_s": {
+          "mean": 0.9254733966710049,
+          "p50": 0.594543317,
+          "p75": 1.287807774,
+          "p90": 1.9410965359999997,
+          "p95": 2.2471265578,
+          "p99": 5.905739819860001
+        },
+        "e2e_s": {
+          "mean": 4.004960405531453,
+          "p50": 2.3076988959999998,
+          "p75": 4.556261611,
+          "p90": 9.320002764799995,
+          "p95": 14.461784870100006,
+          "p99": 25.978773075240042
+        },
+        "full_response_itl_s": {
+          "mean": 0.0027039343320697084,
+          "p50": 0.0026452842842639595,
+          "p75": 0.002955743659340659,
+          "p90": 0.003140217738219895,
+          "p95": 0.0032392245905172416,
+          "p99": 0.0036861426584196056
+        },
+        "interactivity_tokens_per_second_per_user": {
+          "mean": 369.8314667407461,
+          "p50": 378.0312029027331,
+          "p75": 338.3243323012223,
+          "p90": 318.4492552312226,
+          "p95": 308.71585839632047,
+          "p99": 271.28629916584384
+        },
+        "e2e_normalized_tokens_per_second_per_user": {
+          "mean": 136.71513068693173,
+          "p50": 259.9630267756197,
+          "p75": 167.45389835639602,
+          "p90": 92.8085831082614,
+          "p95": 63.85866728061493,
+          "p99": 25.230517180782478
+        }
+      },
+      "requests_per_second": 0.38320553269033686,
+      "input_tokens_per_second_per_gpu": 29961.629749157324,
+      "output_tokens_per_second_per_gpu": 218.12000733342893,
+      "total_tokens_per_second_per_gpu": 30179.749756490753
+    },
+    {
+      "case_id": "C04",
+      "measurement_type": "serving_simulation",
+      "config": {
+        "harness_config": "inputs/C04/workload.json"
+      },
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "revision": "5254448103b6254fc646dacbca1cbbf20e9216c1",
+      "gpu_count": 2,
+      "requests": 2601,
+      "normalized_requests": 2601,
+      "decode_requests": 2598,
+      "source": "C04/result/profile_export.jsonl",
+      "stats": {
+        "ttft_s": {
+          "mean": 1.161458793757401,
+          "p50": 0.672897083,
+          "p75": 1.239347947,
+          "p90": 2.2742146359999995,
+          "p95": 3.822116693,
+          "p99": 8.867516485
+        },
+        "e2e_s": {
+          "mean": 4.272944099029604,
+          "p50": 2.194667301,
+          "p75": 4.3966856309999995,
+          "p90": 9.419462655,
+          "p95": 15.043825506,
+          "p99": 35.053598707
+        },
+        "full_response_itl_s": {
+          "mean": 0.003213492171979694,
+          "p50": 0.003150021384105211,
+          "p75": 0.003521373704345851,
+          "p90": 0.003998929630183727,
+          "p95": 0.004225284941022631,
+          "p99": 0.004575605335562113
+        },
+        "interactivity_tokens_per_second_per_user": {
+          "mean": 311.18793713567476,
+          "p50": 317.4581623623035,
+          "p75": 283.9800838990377,
+          "p90": 250.06691601973898,
+          "p95": 236.67042908542248,
+          "p99": 218.55031775312634
+        },
+        "e2e_normalized_tokens_per_second_per_user": {
+          "mean": 83.61417978347784,
+          "p50": 205.85123590766213,
+          "p75": 118.80956821183264,
+          "p90": 68.33746914931265,
+          "p95": 42.93723336517713,
+          "p99": 13.535871219835007
+        }
+      },
+      "requests_per_second": 0.7211614177920739,
+      "input_tokens_per_second_per_gpu": 55411.26461198989,
+      "output_tokens_per_second_per_gpu": 350.18902517510725,
+      "total_tokens_per_second_per_gpu": 55761.453637165
+    },
+    {
+      "case_id": "C05",
+      "measurement_type": "serving_simulation",
+      "config": {
+        "harness_config": "inputs/C05/workload.json"
+      },
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "revision": "5254448103b6254fc646dacbca1cbbf20e9216c1",
+      "gpu_count": 2,
+      "requests": 4638,
+      "normalized_requests": 4638,
+      "decode_requests": 4636,
+      "source": "C05/result/profile_export.jsonl",
+      "stats": {
+        "ttft_s": {
+          "mean": 1.1040288656108237,
+          "p50": 0.5453746104999999,
+          "p75": 0.9203123652499999,
+          "p90": 2.0051881134000005,
+          "p95": 4.1460234690999975,
+          "p99": 11.278343120050012
+        },
+        "e2e_s": {
+          "mean": 5.95269072553536,
+          "p50": 2.9492311764999997,
+          "p75": 6.584024998249999,
+          "p90": 13.776534237900002,
+          "p95": 21.904732867649972,
+          "p99": 43.87249367254004
+        },
+        "full_response_itl_s": {
+          "mean": 0.004677592411210548,
+          "p50": 0.004463496240024589,
+          "p75": 0.005324225741687997,
+          "p90": 0.006380993464770189,
+          "p95": 0.006915815477401641,
+          "p99": 0.007580145006059279
+        },
+        "interactivity_tokens_per_second_per_user": {
+          "mean": 213.78519376834777,
+          "p50": 224.03961966695667,
+          "p75": 187.82073648195075,
+          "p90": 156.7154088969146,
+          "p95": 144.59610775730422,
+          "p99": 131.92359766213417
+        },
+        "e2e_normalized_tokens_per_second_per_user": {
+          "mean": 77.98439512304974,
+          "p50": 167.1970136722487,
+          "p75": 118.04780724244347,
+          "p90": 71.2023374572104,
+          "p95": 41.24906162749412,
+          "p99": 11.639993365757254
+        }
+      },
+      "requests_per_second": 1.2794896924683263,
+      "input_tokens_per_second_per_gpu": 113200.4631535115,
+      "output_tokens_per_second_per_gpu": 663.2578832045083,
+      "total_tokens_per_second_per_gpu": 113863.721036716
+    },
+    {
+      "case_id": "C07",
+      "measurement_type": "serving_simulation",
+      "config": {
+        "harness_config": "inputs/C07/workload.json"
+      },
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "revision": "5254448103b6254fc646dacbca1cbbf20e9216c1",
+      "gpu_count": 4,
+      "requests": 304,
+      "normalized_requests": 304,
+      "decode_requests": 303,
+      "source": "C07/result/profile_export.jsonl",
+      "stats": {
+        "ttft_s": {
+          "mean": 0.5551134688782895,
+          "p50": 0.558621979,
+          "p75": 0.77387362975,
+          "p90": 0.9178706307,
+          "p95": 0.9668595901500001,
+          "p99": 1.4046062620600013
+        },
+        "e2e_s": {
+          "mean": 4.804833853486842,
+          "p50": 2.469520901,
+          "p75": 6.54674002825,
+          "p90": 11.580560954099997,
+          "p95": 14.966184788250004,
+          "p99": 27.369108245160042
+        },
+        "full_response_itl_s": {
+          "mean": 0.0021455004461751245,
+          "p50": 0.0021270686198347107,
+          "p75": 0.002152852630066796,
+          "p90": 0.0022175118703296704,
+          "p95": 0.0023615193291427724,
+          "p99": 0.002449268231867769
+        },
+        "interactivity_tokens_per_second_per_user": {
+          "mean": 466.0917231607865,
+          "p50": 470.1305781464199,
+          "p75": 464.49997832363164,
+          "p90": 450.9558723811175,
+          "p95": 423.4561994303042,
+          "p99": 408.2852122886588
+        },
+        "e2e_normalized_tokens_per_second_per_user": {
+          "mean": 173.28863247042452,
+          "p50": 382.1138233898771,
+          "p75": 289.3270071420392,
+          "p90": 162.2983019981136,
+          "p95": 131.02868477902643,
+          "p99": 30.435017322018314
+        }
+      },
+      "requests_per_second": 0.0845039268081003,
+      "input_tokens_per_second_per_gpu": 6436.999966386045,
+      "output_tokens_per_second_per_gpu": 42.12944660885058,
+      "total_tokens_per_second_per_gpu": 6479.1294129948965
+    },
+    {
+      "case_id": "C08",
+      "measurement_type": "serving_simulation",
+      "config": {
+        "harness_config": "inputs/C08/workload.json"
+      },
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "revision": "5254448103b6254fc646dacbca1cbbf20e9216c1",
+      "gpu_count": 4,
+      "requests": 443,
+      "normalized_requests": 443,
+      "decode_requests": 442,
+      "source": "C08/result/profile_export.jsonl",
+      "stats": {
+        "ttft_s": {
+          "mean": 0.4623585122505643,
+          "p50": 0.422612809,
+          "p75": 0.6249263455,
+          "p90": 0.8928670982,
+          "p95": 1.0040310323999995,
+          "p99": 1.6208016039199993
+        },
+        "e2e_s": {
+          "mean": 3.71264299589842,
+          "p50": 1.5449099669999997,
+          "p75": 4.761225769999999,
+          "p90": 10.560388969800002,
+          "p95": 13.641298201199998,
+          "p99": 23.960298708779927
+        },
+        "full_response_itl_s": {
+          "mean": 0.0021639103366897458,
+          "p50": 0.002123220250420168,
+          "p75": 0.002168639118723699,
+          "p90": 0.0023805192047201503,
+          "p95": 0.002449276886996337,
+          "p99": 0.002648920445048013
+        },
+        "interactivity_tokens_per_second_per_user": {
+          "mean": 462.12635664458986,
+          "p50": 470.98269706221396,
+          "p75": 461.11867639302125,
+          "p90": 420.0764261918896,
+          "p95": 408.28376951139523,
+          "p99": 377.5122812274094
+        },
+        "e2e_normalized_tokens_per_second_per_user": {
+          "mean": 186.7617149955918,
+          "p50": 341.04366218122834,
+          "p75": 269.95660172783096,
+          "p90": 156.3140872257731,
+          "p95": 122.70743031442473,
+          "p99": 35.33615545004931
+        }
+      },
+      "requests_per_second": 0.1229008340547014,
+      "input_tokens_per_second_per_gpu": 6566.646771818038,
+      "output_tokens_per_second_per_gpu": 46.686087372406845,
+      "total_tokens_per_second_per_gpu": 6613.332859190446
+    },
+    {
+      "case_id": "C09",
+      "measurement_type": "serving_simulation",
+      "config": {
+        "harness_config": "inputs/C09/workload.json"
+      },
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "revision": "5254448103b6254fc646dacbca1cbbf20e9216c1",
+      "gpu_count": 4,
+      "requests": 1390,
+      "normalized_requests": 1390,
+      "decode_requests": 1388,
+      "source": "C09/result/profile_export.jsonl",
+      "stats": {
+        "ttft_s": {
+          "mean": 0.7443580470223021,
+          "p50": 0.48832331149999997,
+          "p75": 1.05314023825,
+          "p90": 1.6192955034999998,
+          "p95": 1.9244202921999995,
+          "p99": 3.755498788499977
+        },
+        "e2e_s": {
+          "mean": 3.477076107661151,
+          "p50": 1.943528287,
+          "p75": 3.8847013209999997,
+          "p90": 7.904220452199997,
+          "p95": 12.3569806378,
+          "p99": 23.084114746179946
+        },
+        "full_response_itl_s": {
+          "mean": 0.002388836530814757,
+          "p50": 0.00236782078661705,
+          "p75": 0.0025576970018278966,
+          "p90": 0.0027179625107984573,
+          "p95": 0.0028079051477832508,
+          "p99": 0.0030188205375453856
+        },
+        "interactivity_tokens_per_second_per_user": {
+          "mean": 418.61382606156457,
+          "p50": 422.3292597362146,
+          "p75": 390.97672604899446,
+          "p90": 367.92266119455394,
+          "p95": 356.1373861896536,
+          "p99": 331.2551996923619
+        },
+        "e2e_normalized_tokens_per_second_per_user": {
+          "mean": 154.25207628673522,
+          "p50": 304.9904218079253,
+          "p75": 202.46711239655318,
+          "p90": 115.71489387334246,
+          "p95": 77.09209689440047,
+          "p99": 20.916754225981144
+        }
+      },
+      "requests_per_second": 0.38556893166055206,
+      "input_tokens_per_second_per_gpu": 15190.107746935311,
+      "output_tokens_per_second_per_gpu": 110.11820949453305,
+      "total_tokens_per_second_per_gpu": 15300.225956429844
+    },
+    {
+      "case_id": "C10",
+      "measurement_type": "serving_simulation",
+      "config": {
+        "harness_config": "inputs/C10/workload.json"
+      },
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "revision": "5254448103b6254fc646dacbca1cbbf20e9216c1",
+      "gpu_count": 4,
+      "requests": 2661,
+      "normalized_requests": 2661,
+      "decode_requests": 2658,
+      "source": "C10/result/profile_export.jsonl",
+      "stats": {
+        "ttft_s": {
+          "mean": 0.8859911423100338,
+          "p50": 0.531103496,
+          "p75": 0.9954659969999999,
+          "p90": 1.5836565089999999,
+          "p95": 2.520431511,
+          "p99": 6.913581846600001
+        },
+        "e2e_s": {
+          "mean": 3.5836074517301766,
+          "p50": 1.776450631,
+          "p75": 3.6825568349999998,
+          "p90": 8.211515663,
+          "p95": 12.599160222999998,
+          "p99": 30.23976039820016
+        },
+        "full_response_itl_s": {
+          "mean": 0.0027060880262483695,
+          "p50": 0.0026868021198511666,
+          "p75": 0.0029019384129714085,
+          "p90": 0.0031706541815198315,
+          "p95": 0.003331232387583194,
+          "p99": 0.0036189375100315105
+        },
+        "interactivity_tokens_per_second_per_user": {
+          "mean": 369.53712898481234,
+          "p50": 372.18967210558634,
+          "p75": 344.59725110984033,
+          "p90": 315.3923268669612,
+          "p95": 300.1892043699476,
+          "p99": 276.32419659860136
+        },
+        "e2e_normalized_tokens_per_second_per_user": {
+          "mean": 123.73607471407689,
+          "p50": 248.20897793711106,
+          "p75": 151.93437994645947,
+          "p90": 93.10222614666525,
+          "p95": 59.14113516590919,
+          "p99": 18.7935277873664
+        }
+      },
+      "requests_per_second": 0.7370749460368168,
+      "input_tokens_per_second_per_gpu": 28515.511148318146,
+      "output_tokens_per_second_per_gpu": 182.62984579632808,
+      "total_tokens_per_second_per_gpu": 28698.140994114474
+    }
+  ]
+}
