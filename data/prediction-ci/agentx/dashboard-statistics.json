@@ -2,7 +2,7 @@
   "schema_version": 1,
   "case_count": 9,
   "clock": "simulator virtual time",
-  "simopus_commit": "4a919f7c00a5d847d0168c2d1d80f07d11ea2ad8",
+  "simopus_commit": "f5cddb913618c1655e97519e1789a53a1e017d9e",
   "normalized_definition": "1 / statistic(E2E seconds / actual output tokens) over eligible requests",
   "cases": [
     {
