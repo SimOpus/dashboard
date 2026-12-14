@@ -1,0 +1,42 @@
+{
+  "coverage": {
+    "accepted": {
+      "formal_requests": 14040,
+      "points": 130
+    },
+    "formal_requests_per_series": 15840,
+    "formal_review": {
+      "formal_requests": 1800,
+      "points": 32
+    },
+    "points": 162
+  },
+  "framework_evidence_sha256": "ca547bd00f0757d86b228a5983fb6759c50682f20f17acab2d69f80aa6f8293b",
+  "framework_version": "0.5.22.dev20261021+g2815eed49c",
+  "intake_sha256": "ca42c81be6741bf811a902639d4366a7465f589dcf1854207e1d86c0b2f34dd7",
+  "matched_accept_length_targets": 3,
+  "matching_geometry": [
+    "isl_tokens",
+    "osl_tokens",
+    "prefix_tokens",
+    "extend_tokens",
+    "concurrency",
+    "tp",
+    "adp"
+  ],
+  "measured_source": "v41-fixed-spur-shape-warmup-20261211",
+  "normalized_definition": "1 / statistic(E2E seconds / actual output tokens) over eligible requests",
+  "original_base_image": "sha256:b28fe77ae3d1c6022da1b579687a5f5ecec08269081301a4887d2093cfd34ae9",
+  "original_base_image_verified_points": 162,
+  "preview_only": true,
+  "reviewed_fixed_id": "v41-fixed-rc1-al284-20261212",
+  "schema_version": 1,
+  "scope": "V4.1 fixed-length internal Pages preview",
+  "source_hashes": {
+    "native_audit_sha256": "e647d76d20dfa5facae1c5a95a9a92989be4ca8f1d695094e8a9497e71bd7901",
+    "native_index_sha256": "0dba8a8d1192b44669db942ead97ac5b7c2aa22a7982de7a81a84f973794c4f1",
+    "native_matrix_sha256": "5285bac4476c47014888d835cd68b94de60ee495c978b3e2886da243863b855e",
+    "rc1_handoff_sha256": "d254518e67edffa2504a02a8e7637ed1fd3de83d30d01b72ac510e592daf0540",
+    "rc1_prediction_tar_sha256": "8cb04b09ebc5b907eb102fb71f41f6fb48a0c21fa24143d7d0ce3f7bdef73e54"
+  }
+}
